@@ -1,0 +1,7 @@
+C:\Users\baracsimartin\Desktop\dolgozatbaracsimartin 2026.12.14\oraifeladat szofteszt\oraifeladat szofteszt\bin\Debug\oraifeladat szofteszt.exe.config
+C:\Users\baracsimartin\Desktop\dolgozatbaracsimartin 2026.12.14\oraifeladat szofteszt\oraifeladat szofteszt\bin\Debug\oraifeladat szofteszt.exe
+C:\Users\baracsimartin\Desktop\dolgozatbaracsimartin 2026.12.14\oraifeladat szofteszt\oraifeladat szofteszt\bin\Debug\oraifeladat szofteszt.pdb
+C:\Users\baracsimartin\Desktop\dolgozatbaracsimartin 2026.12.14\oraifeladat szofteszt\oraifeladat szofteszt\obj\Debug\oraifeladat szofteszt.csproj.AssemblyReference.cache
+C:\Users\baracsimartin\Desktop\dolgozatbaracsimartin 2026.12.14\oraifeladat szofteszt\oraifeladat szofteszt\obj\Debug\oraifeladat szofteszt.csproj.CoreCompileInputs.cache
+C:\Users\baracsimartin\Desktop\dolgozatbaracsimartin 2026.12.14\oraifeladat szofteszt\oraifeladat szofteszt\obj\Debug\oraifeladat szofteszt.exe
+C:\Users\baracsimartin\Desktop\dolgozatbaracsimartin 2026.12.14\oraifeladat szofteszt\oraifeladat szofteszt\obj\Debug\oraifeladat szofteszt.pdb
